@@ -1,0 +1,7 @@
+Usina,Solver,FinalStatus,MSE,a,b,c,d,k,alpha,beta,gamma,omega,mu,tag
+Santa Cruz,ipopt,failure,698.5449,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1,ModelingNew_GeneralMSE
+Santa Cruz,minos,solved,2.3337661020058413e-26,0.0,0.0007638912829937619,0.0,0.0,0.1,0.0,0.0,0.0,0.0,0.1,ModelingNew_GeneralMSE
+Santa Cruz,snopt,solved,6.985449874262643e-14,0.0,0.0007638912753548468,0.0,0.0,0.1,0.0,0.0,0.0,0.0,0.1,ModelingNew_GeneralMSE
+Santa Cruz,ipopt,solved,10890.862706548842,0.0,0.0,3.2930650137899526,0.0,6.45776176710633,0.0,0.0045118233141995725,3.293065013789951,0.0,3.2115142642619503,ModelingNew_IntervalMSE
+Santa Cruz,minos,solved,10892.208777483087,0.0,0.0,6.585958089300067,0.0,0.1,0.0,0.0005055883331443994,0.0,0.0,0.1,ModelingNew_IntervalMSE
+Santa Cruz,snopt,solved,10892.208777483213,0.0,0.0,6.585958089301202,0.0,0.1,0.0,0.0005055883331868112,0.0,0.0,0.1,ModelingNew_IntervalMSE

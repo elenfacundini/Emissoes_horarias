@@ -1,0 +1,7 @@
+Usina,Solver,FinalStatus,MSE,alpha,beta,gamma,omega,mu,tag
+Parnaíba IV,ipopt,solved,46.74972571844975,0.0,0.0,492.61335265547007,0.0,9.99999262632691,ModelingOLD_IntervalMSE
+Parnaíba IV,minos,solved,46.74995412587041,0.0,0.0,492.6132867132867,0.0,0.1,ModelingOLD_IntervalMSE
+Parnaíba IV,snopt,failure,503055.5759074625,0.0,996.9030094993277,0.0,0.0,0.1,ModelingOLD_IntervalMSE
+Parnaíba IV,ipopt,failure,388.4841,0.0,0.0,0.0,0.0,0.1,ModelingOLD_GeneralMSE
+Parnaíba IV,minos,solved,2.908056841006738e-26,0.0,0.29312890825670834,0.0,0.0,0.1,ModelingOLD_GeneralMSE
+Parnaíba IV,snopt,solved,3.884838211691528e-14,0.0,0.2931289053254194,0.0,0.0,0.1,ModelingOLD_GeneralMSE

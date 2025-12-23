@@ -1,0 +1,7 @@
+Usina,Solver,FinalStatus,MSE,alpha,beta,gamma,omega,mu,tag
+Termomacaé,ipopt,solved,3844.064811517869,0.0,7.376264518954638,484.1057273281,6.614658647444277e-07,0.0020189019476471687,ModelingOLD_IntervalMSE
+Termomacaé,minos,solved,3844.0648116912866,0.0,7.376264577801803,484.1057934819479,0.0,0.1,ModelingOLD_IntervalMSE
+Termomacaé,snopt,failure,571051.6527354388,0.0,72.91800458293918,0.0,0.0,0.1,ModelingOLD_IntervalMSE
+Termomacaé,ipopt,failure,398.80089999999996,0.0,0.0,0.0,0.0,0.1,ModelingOLD_GeneralMSE
+Termomacaé,minos,solved,1.0223637331664313e-27,0.0,0.026723018512357782,0.0,0.0,0.1,ModelingOLD_GeneralMSE
+Termomacaé,snopt,solved,3.9880050483396766e-14,0.0,0.026723018245127617,0.0,0.0,0.1,ModelingOLD_GeneralMSE

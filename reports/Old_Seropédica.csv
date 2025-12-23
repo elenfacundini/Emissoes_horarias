@@ -1,0 +1,7 @@
+Usina,Solver,FinalStatus,MSE,alpha,beta,gamma,omega,mu,tag
+Seropédica,conopt,failure,8988316012195080.0,0.0,0.0,0.0,0.0,0.1,ModelingOLD_IntervalMSE
+Seropédica,ipopt,solved,2544403380303172.5,0.0,20210482.841262154,19508510.051926177,0.0,8.466808386840782,ModelingOLD_IntervalMSE
+Seropédica,minos,solved,2557277490039813.5,0.0,19216511.95979132,19683392.952422615,0.0,0.1,ModelingOLD_IntervalMSE
+Seropédica,conopt,failure,1916956549764.0,0.0,0.0,0.0,0.0,0.1,ModelingOLD_GeneralMSE
+Seropédica,ipopt,failure,1916956549764.0,0.0,0.0,0.0,0.0,0.1,ModelingOLD_GeneralMSE
+Seropédica,minos,failure,6.640738306473715e-17,0.0,4977.849656249716,0.0,0.0,0.1,ModelingOLD_GeneralMSE

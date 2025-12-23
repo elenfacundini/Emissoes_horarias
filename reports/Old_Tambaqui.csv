@@ -1,0 +1,7 @@
+Usina,Solver,FinalStatus,MSE,alpha,beta,gamma,omega,mu,tag
+Tambaqui,ipopt,solved,2185.0216325587207,0.0,0.0,531.6529896068579,0.0,9.999999563965554,ModelingOLD_IntervalMSE
+Tambaqui,minos,solved,2185.027839439082,0.0,0.0,531.6524475524549,0.0,0.1,ModelingOLD_IntervalMSE
+Tambaqui,snopt,solved,2185.027839568154,0.0,0.0,531.6526397571117,0.0,0.1,ModelingOLD_IntervalMSE
+Tambaqui,ipopt,failure,453.2641,0.0,0.0,0.0,0.0,0.1,ModelingOLD_GeneralMSE
+Tambaqui,minos,solved,3.2311742677852644e-25,0.15850596598156932,0.0,0.0,0.0,0.1,ModelingOLD_GeneralMSE
+Tambaqui,snopt,solved,4.532631841586499e-14,0.0,0.04956887950576978,0.031118833276767455,0.0,0.1,ModelingOLD_GeneralMSE

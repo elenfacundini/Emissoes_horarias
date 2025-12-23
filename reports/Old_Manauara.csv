@@ -1,0 +1,7 @@
+Usina,Solver,FinalStatus,MSE,alpha,beta,gamma,omega,mu,tag
+Manauara,ipopt,solved,1457.6429806277092,0.0,0.0,522.0398308509473,0.0,9.999999796114247,ModelingOLD_IntervalMSE
+Manauara,minos,solved,1457.6539367844732,0.0,0.0,522.0391608391683,0.0,0.1,ModelingOLD_IntervalMSE
+Manauara,snopt,solved,1457.6539368272372,0.0,0.0,522.0390471445227,0.0,0.1,ModelingOLD_IntervalMSE
+Manauara,ipopt,failure,436.80999999999995,0.0,0.0,0.0,0.0,0.1,ModelingOLD_GeneralMSE
+Manauara,minos,solved,2.133079887717616e-27,0.0,0.09460980015614939,0.0,0.0,0.1,ModelingOLD_GeneralMSE
+Manauara,snopt,solved,4.368105771955016e-14,0.0,0.037386269444009454,0.0368330366410362,0.0,0.1,ModelingOLD_GeneralMSE

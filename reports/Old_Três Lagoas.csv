@@ -1,0 +1,7 @@
+Usina,Solver,FinalStatus,MSE,alpha,beta,gamma,omega,mu,tag
+Três Lagoas,ipopt,solved,410.14669708799676,0.0,0.0,459.2080324499087,0.0,4.478793806002312,ModelingOLD_IntervalMSE
+Três Lagoas,minos,solved,418.54946853165535,0.0,0.0,458.8566433566435,0.0,0.1,ModelingOLD_IntervalMSE
+Três Lagoas,snopt,failure,477854.2213548392,0.0,178.88241690241688,0.0,0.0,0.1,ModelingOLD_IntervalMSE
+Três Lagoas,ipopt,failure,337.4568999999999,0.0,0.0,0.0,0.0,0.1,ModelingOLD_GeneralMSE
+Três Lagoas,minos,solved,5.048709793414476e-29,0.0,0.060658750336961845,0.0,0.0,0.1,ModelingOLD_GeneralMSE
+Três Lagoas,snopt,solved,3.3745687100026346e-14,0.0,0.06065874973037441,0.0,0.0,0.1,ModelingOLD_GeneralMSE

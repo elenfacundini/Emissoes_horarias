@@ -1,0 +1,7 @@
+Usina,Solver,FinalStatus,MSE,a,b,c,d,k,alpha,beta,gamma,omega,mu,tag
+Juiz de Fora,ipopt,failure,460.5316,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1,ModelingNew_GeneralMSE
+Juiz de Fora,minos,solved,6.184669496932733e-28,0.0,0.0029320967758516207,0.0,0.0,0.1,0.0,0.0,0.0,0.0,0.1,ModelingNew_GeneralMSE
+Juiz de Fora,snopt,solved,4.605315084783972e-14,0.0,0.0028858600563950987,0.0,0.0,0.1,0.002381952405757172,0.0,0.0,0.0,0.1,ModelingNew_GeneralMSE
+Juiz de Fora,ipopt,solved,79.47964247689524,0.0,0.0,2.6815742580252238,0.0,9.999949083693798,0.0,8.702452227591795e-05,2.6815742580252238,0.0,9.999999866852027,ModelingNew_IntervalMSE
+Juiz de Fora,minos,solved,79.49284823969347,0.0,0.0,5.363139860139854,0.0,0.1,0.0,5.512037312010862e-05,0.0,0.0,0.1,ModelingNew_IntervalMSE
+Juiz de Fora,snopt,failure,719180.3458578826,0.0,6.749023582146615,0.0,0.0,0.1,5.586453479607868,0.0,0.0,0.0,0.1,ModelingNew_IntervalMSE

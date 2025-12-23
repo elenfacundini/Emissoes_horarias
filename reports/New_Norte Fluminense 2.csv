@@ -1,0 +1,7 @@
+Usina,Solver,FinalStatus,MSE,a,b,c,d,k,alpha,beta,gamma,omega,mu,tag
+Norte Fluminense 2,ipopt,failure,245.86239999999998,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1,ModelingNew_GeneralMSE
+Norte Fluminense 2,minos,solved,3.2920427752321176e-25,0.0009082616610548964,0.0,0.0,0.0,0.1,0.0,0.0,0.0,0.0,0.1,ModelingNew_GeneralMSE
+Norte Fluminense 2,snopt,solved,2.458760054187525e-14,0.0,0.0009035948691310396,0.0,0.0,0.1,0.0008645576280117043,0.0,0.0,0.0,0.1,ModelingNew_GeneralMSE
+Norte Fluminense 2,ipopt,solved,209.36829187214926,0.0,0.0,1.9586252711634575,0.0,9.999573137105484,0.0,0.0024962300629717367,1.9586252711634575,0.0,10.0,ModelingNew_IntervalMSE
+Norte Fluminense 2,minos,solved,209.73573843771305,0.0,0.0,3.9171398601400758,0.0,0.1,0.0,0.0023864122269278095,0.0,0.0,0.1,ModelingNew_IntervalMSE
+Norte Fluminense 2,snopt,solved?,266894.35587163316,0.0,3.871403894528239,0.0,0.0,0.1,3.7568481451165687,0.0,0.0,0.0,0.1,ModelingNew_IntervalMSE

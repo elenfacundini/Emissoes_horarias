@@ -1,0 +1,7 @@
+Usina,Solver,FinalStatus,MSE,alpha,beta,gamma,omega,mu,tag
+J. Lacerda A-2,ipopt,solved,2316.2785969630263,0.0,0.0,1078.88842662827,0.0,6.842911315585724,ModelingOLD_IntervalMSE
+J. Lacerda A-2,minos,failure,2316.2804962230152,0.0,0.0,1078.8874131269383,0.0,0.1,ModelingOLD_IntervalMSE
+J. Lacerda A-2,snopt,failure,974838.007397458,0.0,1077.68511201044,0.0,0.0,0.1,ModelingOLD_IntervalMSE
+J. Lacerda A-2,ipopt,failure,1859.3343999999997,0.0,0.0,0.0,0.0,0.1,ModelingOLD_GeneralMSE
+J. Lacerda A-2,minos,solved,1.1152599933652577e-25,0.0,0.16566289828081543,0.0,0.0,0.1,ModelingOLD_GeneralMSE
+J. Lacerda A-2,snopt,solved,1.8593336659716145e-13,0.0,0.1656628966241872,0.0,0.0,0.1,ModelingOLD_GeneralMSE
